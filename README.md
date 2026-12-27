@@ -9,3 +9,5 @@ Founder of these websites:
 - [Emojily](https://emojily.site) — emoji and slang meanings with Urdu matlab
 - [PetFoods](https://petfoods.site) — can dogs and cats eat safe food guide
 - [PetName](https://petname.site) — pet names with meaning and generator
+- 
+- [Typely](https://typely.site/) — free typing speed, CPS and reaction time tests
