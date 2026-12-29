@@ -13,3 +13,5 @@ Founder of these websites:
 - [Typely](https://typely.site/) — free typing speed, CPS and reaction time tests
 
 - [DaysUntil](https://daysuntil.site/) — live countdowns to Ramadan, Eid, Christmas, New Year, birthdays and holidays worldwide, plus free date calculators
+
+- [Chessly](https://chessly.site/) — play chess online free vs computer, no sign up
